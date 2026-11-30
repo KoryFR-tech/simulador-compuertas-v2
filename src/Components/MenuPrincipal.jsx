@@ -15,8 +15,8 @@ export default function MenuPrincipal() {
         },
         {
             id: 'calculo-integral',
-            titulo: 'Circutios Combinacionales',
-            descripcion: 'Visualiza el área bajo la curva y compara aproximaciones rectangules con la integral definida.',
+            titulo: 'Simulador de una Integral Definiada',
+            descripcion: 'Resuelve paso a paso integrales de funciones polinómicas mediante Sumas de Riemann por el extremo derecho al límite (n → ∞).',
             ruta: '/calculo-integral',
             disponible: false,
         },
