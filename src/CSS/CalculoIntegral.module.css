@@ -1,0 +1,421 @@
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 60px 20px;
+  color: #f8fafc;
+}
+
+.badgeSuperior {
+  width: fit-content;
+  margin: 0 auto 20px auto;
+  padding: 8px 22px;
+  border-radius: 999px;
+  background-color: #161e2e;
+  border: 1px solid #2d3748;
+  color: #93c5fd;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.8px;
+  text-align: center;
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  color: #f8fafc;
+}
+
+.subtitulo {
+  text-align: center;
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  margin: 0 0 4px 0;
+}
+
+.subtituloSecundario {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #94a3b8;
+  margin: 0 0 28px 0;
+}
+
+/* PANEL DE ENTRADA */
+.panelEntrada {
+  background-color: #161e2e;
+  border: 1px solid #2d3748;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.tituloPanel {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin: 0 0 16px 0;
+  color: #f8fafc;
+  text-align: left;
+}
+
+.filaEjemplos {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.etiquetaEjemplos {
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.grupoEjemplos {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.btnEjemplo {
+  flex: 1;
+  min-width: 190px;
+  padding: 9px 14px;
+  background-color: #0f172a;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btnEjemplo:hover {
+  border-color: #2563eb;
+  background-color: #1e293b;
+}
+
+.divisor {
+  border: none;
+  border-top: 1px solid #2d3748;
+  margin: 18px 0;
+}
+
+.campoGrupo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.campoGrupo label {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #f1f5f9;
+}
+
+.filaInputFx {
+  display: flex;
+  gap: 10px;
+}
+
+.inputControl {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: 1.05rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.inputControl:focus {
+  border-color: #2563eb;
+}
+
+.inputError {
+  border-color: #ef4444 !important;
+}
+
+.textoError {
+  color: #f87171;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.btnPotencia {
+  padding: 0 18px;
+  background-color: #2d3748;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btnPotencia:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.gridLimites {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.notaSimbolica {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  margin: 2px 0 18px 0;
+}
+
+.barraAcciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.accionesIzquierda {
+  display: flex;
+  gap: 10px;
+}
+
+.btnCalcular {
+  padding: 11px 22px;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btnCalcular:hover {
+  background-color: #1d4ed8;
+}
+
+.btnCalcularDeshabilitado {
+  background-color: #334155;
+  color: #cbd5e1;
+}
+
+.btnLimpiar {
+  padding: 11px 18px;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btnLimpiar:hover {
+  background-color: #1e293b;
+}
+
+.linkMenu {
+  text-decoration: none;
+}
+
+.btnMenu {
+  padding: 11px 20px;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btnMenu:hover {
+  background-color: #1d4ed8;
+}
+
+/* TARJETA DE ESPERA / ERROR */
+.tarjetaEstado {
+  background-color: #161e2e;
+  border: 1px solid #2d3748;
+  border-left: 4px solid #2563eb;
+  border-radius: 12px;
+  padding: 36px 20px;
+  text-align: center;
+}
+
+.iconoSigma {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #93c5fd;
+  margin-bottom: 10px;
+}
+
+.tarjetaEstado h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  color: #f8fafc;
+}
+
+.tarjetaEstado p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+/* LISTA DE LOS 7 PASOS */
+.listaPasos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tarjetaPaso {
+  background-color: #161e2e;
+  border: 1px solid #2d3748;
+  border-left: 4px solid #2563eb;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.tarjetaPasoFinal {
+  border-left-color: #22c55e;
+}
+
+.cabeceraPaso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.pildoraPaso {
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 5px 12px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+}
+
+.pildoraFinal {
+  background-color: #22c55e;
+}
+
+.tituloPaso {
+  color: #93c5fd;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.tituloPasoFinal {
+  color: #86efac;
+}
+
+.cajaFormula {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 16px 18px;
+  overflow-x: auto;
+}
+
+.cajaFormula p {
+  margin: 0 0 8px 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #f8fafc;
+}
+
+.cajaFormula p:last-child {
+  margin-bottom: 0;
+}
+
+.rangoK {
+  color: #cbd5e1 !important;
+  font-size: 0.95rem !important;
+}
+
+.subtituloIdentidades {
+  color: #93c5fd !important;
+  font-weight: bold;
+  font-size: 0.95rem !important;
+}
+
+.ecuacionSustituida {
+  margin-top: 10px !important;
+  padding-top: 10px;
+  border-top: 1px solid #1e293b;
+}
+
+.lineaLimite {
+  color: #4ade80 !important;
+  font-weight: bold;
+}
+
+.tachado {
+  color: #f87171;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  font-weight: normal;
+}
+
+.resultadoDestacado {
+  color: #4ade80 !important;
+  font-size: 1.2rem !important;
+  font-weight: 800;
+  margin-top: 8px !important;
+}
+
+@media (max-width: 768px) {
+  .container h1 {
+    font-size: 1.55rem;
+  }
+
+  .grupoEjemplos {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btnEjemplo {
+    width: 100%;
+    text-align: left;
+  }
+
+  .barraAcciones {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .accionesIzquierda {
+    width: 100%;
+  }
+
+  .btnCalcular {
+    flex: 2;
+  }
+
+  .btnLimpiar {
+    flex: 1;
+  }
+
+  .linkMenu,
+  .btnMenu {
+    width: 100%;
+  }
+}
