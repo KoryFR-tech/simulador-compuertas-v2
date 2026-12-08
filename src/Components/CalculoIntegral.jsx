@@ -368,7 +368,7 @@ const SIMBOLOS= {
                 Sumas de Riemann por el extremo derecho al limite (n {SIMBOLOS.felcha} {SIMBOLOS.infinito})
             </p>
             <p className={styles.subtituloSecundario}>
-                Procedimiento algebraico paso a padso 
+                Procedimiento algebraico paso a paso 
             </p>
 
             {/*Panel de parametros de entrada*/}
