@@ -5,27 +5,6 @@ import CompuertaAnd from './Components/CompuertaAnd';
 import CompuertaOr from './Components/CompuertaOr';
 import CompuertaXor from './Components/CompuertaXor';
 import CalculoIntegral from './Components/CalculoIntegral';
-// function Home() 
-//     const navigate = useNavigate();
-//     const [modalAbierto, setModalAbierto] = useState (false);
-//     return(
-//         <div className="container-compuertas">
-//             <h1>SIMULADOR DE LÓGICA DIGITAL</h1>
-//             <h2>Aprende de forma interactiva el funcionamiento de las compuertas lógicas</h2>
-//             <p>Selecciona una compuerta para comenzar:</p>
-//             <div className="container-btnsCompuertas">
-//                 <button onClick={() => navigate('/and')}>Compuerta AND</button>
-//                 <button onClick={() => navigate('/or')}>Compuerta OR</button>
-//                 <button onClick={() => navigate('/xor')}>Compuerta XOR</button>
-//             </div>
-//             <button className="btn-info" onClick={() => setModalAbierto(true)}>ℹ️Información</button>
-//             <ModalInfo
-//                 isOpen={modalAbierto}
-//                 onClose={() => setModalAbierto(false)}
-//             />
-//         </div>
-//     );
-// }
 
 export default function App() {
     return(

@@ -15,7 +15,7 @@ export default function MenuPrincipal() {
         },
         {
             id: 'calculo-integral',
-            titulo: 'Simulador de una Integral Definiada',
+            titulo: 'Simulador de una Integral Definida',
             descripcion: 'Resuelve paso a paso integrales de funciones polinómicas mediante Sumas de Riemann por el extremo derecho al límite (n → ∞).',
             ruta: '/calculo-integral',
             disponible: true,
