@@ -359,7 +359,7 @@ const SIMBOLOS= {
 
 
     return(
-        <div className={styles.ccontainer}>
+        <div className={styles.container}>
             <div className={styles.badgeSuperior}>
                 <span>CALCULO INTEGRAL</span>
             </div>
