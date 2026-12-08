@@ -365,7 +365,7 @@ const SIMBOLOS= {
             </div>
             <h1>SIMULACIÓN DE UNA INTEGRAL DEFINIDA</h1>
             <p className={styles.subtitulo}>
-                Sumas de Riemann por el extremo derecho al limite (n {SIMBOLOS.felcha} {SIMBOLOS.infinito})
+                Sumas de Riemann por el extremo derecho al limite (n {SIMBOLOS.flecha} {SIMBOLOS.infinito})
             </p>
             <p className={styles.subtituloSecundario}>
                 Procedimiento algebraico paso a paso 
